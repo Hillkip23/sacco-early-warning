@@ -1,0 +1,154 @@
+year: 2023
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX V: GROWTH PERFORMANCE INDICATORS FOR DT-SACCOS'
+  header: ' - G N IK N A R 3 2 0 2 NAME OF DT-SACCO SOCIETY TOTAL ASSETS (KSHS. BILLIONS) TOTAL DEPOSITS (KSHS. B ILLIONS)
+    GROSS LOANS (KSHS. BILLIONS) TOTAL INCOME TOTAL ASSETS TOTAL DEPOSITS GROSS LOANS (KSHS. (KSHS. BILLIONS) (KSHS. B ILLIONS)
+    (KSHS. BILLIONS) BILLIONS) 2022 2023 2022 2023 2022 2023 2022 20'
+  header_measures:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  pages:
+  - 148
+  - 149
+  - 150
+  - 151
+  - 152
+  table_ids:
+  - p148_t1
+  - p149_t1
+  - p150_t1
+  - p151_t1
+  - p152_t1
+  n_values: 8
+  values:
+  - total_assets@prev
+  - total_assets
+  - deposits@prev
+  - deposits
+  - gross_loans@prev
+  - gross_loans
+  - total_income@prev
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 1.38
+  rows: 174
+  rank_gaps: []
+  rows_not_read: []
+- kind: stability
+  sacco_type: DT
+  heading: 'APPENDIX VI: FINANCIAL STABILITY INDICES FOR DT-SACCOS'
+  header: ' NAME OF DT- SACCO S OCIETY CORE CAPITAL TO TOTAL ASSETS (CCA) CORE CAPITAL TO TOTAL DEPOSITS (CCD) INSTITUTIONAL
+    CAPITAL TO TOTAL ASSETS (ICA) EXTERNAL NPL R ATIO BORROWING NAME OF DT- TO TOTAL SACCO S OCIETY ASSETS # PRESCRIBED MINIMUM
+    10% MINIMUM 8% MINIMUM 8% MAXIMUM 25% - STANDARD MINIMUM 10% M'
+  header_measures:
+  - core_capital_to_assets
+  - core_capital_to_deposits
+  - institutional_capital_to_assets
+  - npl_ratio
+  pages:
+  - 153
+  - 154
+  - 155
+  - 156
+  table_ids:
+  - p153_t1
+  - p154_t1
+  - p155_t1
+  - p156_t1
+  n_values: 10
+  values:
+  - core_capital_to_assets@prev
+  - core_capital_to_assets
+  - core_capital_to_deposits@prev
+  - core_capital_to_deposits
+  - institutional_capital_to_assets@prev
+  - institutional_capital_to_assets
+  - external_borrowing_to_assets@prev
+  - external_borrowing_to_assets
+  - npl_ratio@prev
+  - npl_ratio
+  unit_factor: 1.0
+  rows: 174
+  rank_gaps: []
+  rows_not_read: []
+- kind: growth
+  sacco_type: NWDT
+  heading: 'APPENDIX VII: GROWTH PERFORMANCE INDICATORS FOR NWDT-SACCOS'
+  header: ' - G N IK N A R 3 2 0 2 NAME OF NWDT- SACCO SOCIETY TOTAL ASSETS (KSHS. MILLIONS) TOTAL DEPOSITS GROSS LOANS TOTAL
+    INCOME (KSHS. (KSHS. (KSHS. MILLIONS) MILLIONS) MILLIONS) 2022 2023 2022 2023 2022 2023 2022 2023 LARGE TIERED (SIZED)
+    NWDT-SACCOs BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  pages:
+  - 157
+  - 158
+  - 159
+  - 160
+  - 161
+  table_ids:
+  - p157_t1
+  - p158_t1
+  - p159_t1
+  - p160_t1
+  - p161_t1
+  n_values: 8
+  values:
+  - total_assets@prev
+  - total_assets
+  - deposits@prev
+  - deposits
+  - gross_loans@prev
+  - gross_loans
+  - total_income@prev
+  - total_income
+  unit_factor: 1.0
+  median_total_assets_printed: 297.9
+  rows: 183
+  rank_gaps: []
+  rows_not_read: []
+- kind: stability
+  sacco_type: NWDT
+  heading: 'APPENDIX VIII: FINANCIAL STABILITY INDICES FOR NWDT-SACCOS'
+  header: ' NAME OF NWDT- SACCO CORE CAPITAL TO TOTAL ASSETS (CCA) CORE CAPITAL TO TOTAL DEPOSITS (CCD) RETAINED EXTERNAL
+    BORROWING TO TOTAL ASSETS NPL RATIO EARNINGS & NAME OF NWDT- RESERVES TO CORE SACCO CAPITAL (RCC) # PRESCRIBED MINIMUM
+    8% MINIMUM 5% MINIMUM 50% MAXIMUM 25% - STANDARD MINIMUM 8% MINIMUM 5%'
+  header_measures:
+  - core_capital_to_assets
+  - core_capital_to_deposits
+  - external_borrowing_to_assets
+  - npl_ratio
+  pages:
+  - 162
+  - 163
+  - 164
+  - 165
+  table_ids:
+  - p162_t1
+  - p163_t1
+  - p164_t1
+  - p165_t1
+  n_values: 10
+  values:
+  - core_capital_to_assets@prev
+  - core_capital_to_assets
+  - core_capital_to_deposits@prev
+  - core_capital_to_deposits
+  - retained_earnings_to_core_capital@prev
+  - retained_earnings_to_core_capital
+  - external_borrowing_to_assets@prev
+  - external_borrowing_to_assets
+  - npl_ratio@prev
+  - npl_ratio
+  unit_factor: 1.0
+  rows: 183
+  rank_gaps: []
+  rows_not_read: []
+events: []
+renames: []

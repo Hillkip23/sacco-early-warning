@@ -1,0 +1,132 @@
+{
+  "synthetic_data": false,
+  "features": [
+    "log_assets",
+    "asset_growth",
+    "deposit_growth",
+    "loan_growth",
+    "income_growth",
+    "loans_to_deposits",
+    "loans_to_assets",
+    "deposits_to_assets",
+    "income_to_assets",
+    "core_capital_to_assets",
+    "core_capital_to_deposits",
+    "institutional_capital_to_assets",
+    "retained_earnings_to_core_capital",
+    "liquidity_ratio",
+    "npl_ratio",
+    "external_borrowing_to_assets",
+    "d_core_capital_to_assets",
+    "d_npl_ratio",
+    "capital_headroom",
+    "size_rank_pct",
+    "d_size_rank_pct",
+    "is_nwdt",
+    "breach_count_now"
+  ],
+  "models": {
+    "gbm": {
+      "n": 601,
+      "events": 4,
+      "base_rate": 0.0066555740432612314,
+      "auc": 0.6855108877721943,
+      "pr_auc": 0.01600947564530265,
+      "brier": 0.006689005024157519,
+      "top_decile_capture": 0.25,
+      "auc_95ci": [
+        0.4113912651327989,
+        0.9044030100334448
+      ],
+      "by_year": {
+        "2023": {
+          "n": 288,
+          "events": 1,
+          "base_rate": 0.003472222222222222,
+          "auc": 0.9024390243902439,
+          "pr_auc": 0.034482758620689655,
+          "brier": 0.0035044417042822606,
+          "top_decile_capture": 1.0
+        },
+        "2024": {
+          "n": 313,
+          "events": 3,
+          "base_rate": 0.009584664536741214,
+          "auc": 0.7096774193548387,
+          "pr_auc": 0.022270557345745314,
+          "brier": 0.009619210251390984,
+          "top_decile_capture": 0.0
+        }
+      }
+    },
+    "headroom_rule": {
+      "n": 601,
+      "events": 4,
+      "base_rate": 0.0066555740432612314,
+      "auc": 0.6258375209380235,
+      "pr_auc": 0.038938512152995104,
+      "brier": 0.03474172744160463,
+      "top_decile_capture": 0.25,
+      "auc_95ci": [
+        0.04891485809682807,
+        0.9575231864018077
+      ],
+      "by_year": {
+        "2023": {
+          "n": 288,
+          "events": 1,
+          "base_rate": 0.003472222222222222,
+          "auc": 0.04181184668989546,
+          "pr_auc": 0.0036231884057971015,
+          "brier": 0.03499128046172949,
+          "top_decile_capture": 0.0
+        },
+        "2024": {
+          "n": 313,
+          "events": 3,
+          "base_rate": 0.009584664536741214,
+          "auc": 0.8247311827956989,
+          "pr_auc": 0.10836385836385835,
+          "brier": 0.034512106771329994,
+          "top_decile_capture": 0.3333333333333333
+        }
+      }
+    },
+    "logistic": {
+      "n": 601,
+      "events": 4,
+      "base_rate": 0.0066555740432612314,
+      "auc": 0.6381909547738693,
+      "pr_auc": 0.010962908120314646,
+      "brier": 0.008258259765497763,
+      "top_decile_capture": 0.0,
+      "auc_95ci": [
+        0.5127647714604237,
+        0.7920167504187604
+      ],
+      "by_year": {
+        "2023": {
+          "n": 288,
+          "events": 1,
+          "base_rate": 0.003472222222222222,
+          "auc": 0.5958188153310104,
+          "pr_auc": 0.008547008547008548,
+          "brier": 0.0065440447765755146,
+          "top_decile_capture": 0.0
+        },
+        "2024": {
+          "n": 313,
+          "events": 3,
+          "base_rate": 0.009584664536741214,
+          "auc": 0.6774193548387096,
+          "pr_auc": 0.0218128569810527,
+          "brier": 0.009835556624314401,
+          "top_decile_capture": 0.0
+        }
+      }
+    }
+  },
+  "champion": "gbm",
+  "latest_year": 2025,
+  "n_scored": 358
+}

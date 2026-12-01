@@ -1,0 +1,34 @@
+year: 2020
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX III: SUMMARY OF THE PERFORMANCE OF DT-SACCOS BY TOTAL ASSETS'
+  header: 'G N IK N A R NAME OF DT-SACCO SOCIETY TOTAL TOTAL GROSS TOTAL ASSETS DEPOSITS LOANS INCOME (KSHS. (KSHS. (KSHS.
+    (KSHS. BILLIONS) BILLIONS) BILLIONS) BILLIONS) LARGE TIERED (SIZED) D-SACCOS BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  pages:
+  - 85
+  - 86
+  - 87
+  - 88
+  - 89
+  table_ids:
+  - p085_t1
+  - p086_t1
+  - p087_t1
+  - p088_t1
+  - p089_t1
+  n_values: 4
+  values:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 1.17
+  rows: 175
+  rank_gaps: []
+  rows_not_read: []
+events: []
+renames: []

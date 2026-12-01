@@ -1,0 +1,44 @@
+# What counts as "distress next year", and how the model is validated.
+
+# Statutory minimums (percent) by SACCO type, as printed under "PRESCRIBED STANDARD(S)" in the
+# financial stability appendices of the 2022-2025 SASRA reports. The NWDT retained earnings &
+# reserves / core capital minimum is printed as 50% in 2022-2024 and 5% in 2025 (likely a typo);
+# 50% is used. Liquidity is only published per SACCO for 2021-2022, so it is a feature, not a rule.
+thresholds_by_type:
+  DT:
+    core_capital_to_assets: {min: 10}
+    core_capital_to_deposits: {min: 8}
+    institutional_capital_to_assets: {min: 8}
+    external_borrowing_to_assets: {max: 25}
+  NWDT:
+    core_capital_to_assets: {min: 8}
+    core_capital_to_deposits: {min: 5}
+    retained_earnings_to_core_capital: {min: 50}
+    external_borrowing_to_assets: {max: 25}
+
+# Which ratio breaches count as distress. Core capital / total assets is the headline capital
+# adequacy rule; the other ratios are used as early-warning inputs, not as the definition of
+# distress (in 2021 about 4 in 10 SACCOs breached at least one secondary ratio).
+distress_ratios: [core_capital_to_assets]
+
+# Other distress signals (each can be switched off).
+signals:
+  breach: true                    # a ratio in distress_ratios below its minimum
+  negative_core_capital: true
+  event: true                     # licence revoked / not renewed (voluntary mergers excluded)
+  exit: revoked_only              # leaving the report counts only with a recorded revocation; unexplained
+                                  # exits were checked and were mostly mergers or name changes (true = all)
+  asset_drop_pct: null            # asset falls were mostly mergers or restatements, not distress (e.g. 15)
+
+# Target: distress in t+1 for a SACCO that was NOT in distress in t.
+new_distress_only: true
+
+# Per-SACCO capital ratios start in 2021 (from the 2022 report). Earlier years have only
+# growth figures, so a "distress" label there would mean something different. The model
+# learns and is tested from this year on; earlier years still feed growth features and charts.
+model_start_year: 2021
+
+validation:
+  min_train_years: 2              # backtest starts once this many labelled years exist
+  bootstrap: 500                  # resamples for AUC confidence intervals
+  random_state: 42

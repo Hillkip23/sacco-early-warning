@@ -1,0 +1,293 @@
+year: 2017
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX III: SUMMARY OF PERFORMANCE OF DT-SACCOS BY TOTAL ASSET SIZES'
+  header: ' L A T O T .s h s K ( S T E S S A ) s n o illiM L A T O T S T IS O P E D .s h s K ( ) n o illiM S N A O L T E N
+    .s h s K ( ) s n o illiM R E V O N R U T .s h s K ( ) s n o illiM No. NAME OF DT-SACCO LARGE TIER DT-SACCOs (TOTAL ASSETS
+    ABOVE KSHS 5 BILLION) '
+  header_measures:
+  - total_assets
+  pages:
+  - 98
+  - 99
+  - 100
+  - 101
+  - 102
+  - 103
+  table_ids:
+  - p098_t1
+  - p099_t1
+  - p100_t1
+  - p101_t1
+  - p102_t1
+  - p103_t1
+  n_values: 4
+  values:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  unit_factor: 1.0
+  median_total_assets_printed: 830.09
+  rows: 174
+  rank_gaps: []
+  note: Page text suggested billions but the median total assets printed is 830.09, so the figures are read as KSh millions.
+  rows_not_read: []
+events: []
+renames:
+- old_name: MARAKWET TEACHERS SACCO
+  new_name: SMART LIFE SACCO
+  cs_no: '7590'
+- old_name: KONOIN SACCO
+  new_name: K-PILLAR SACCO
+  cs_no: '6569'
+- old_name: KIPSIGIS TEACHERS SACCO
+  new_name: IMARISHA SACCO
+  cs_no: '2885'
+- old_name: KONOIN SACCO
+  new_name: K-PILLAR SA
+  cs_no: '6569'
+- old_name: MURATA SACCO
+  new_name: AMICA SACCO
+  cs_no: '8056'
+- old_name: URUKU RURAL SACCO
+  new_name: TIMES-U SACCO
+  cs_no: '6864'
+- old_name: RUKURIRI RURAL SACCO
+  new_name: COUNTY SACCO
+  cs_no: '6917'
+- old_name: ORTHODOX SACCO
+  new_name: MILIKI SACCO
+  cs_no: '10120'
+- old_name: MERU MWALIMU SACCO
+  new_name: SOLUTION SACCO
+  cs_no: '6825'
+- old_name: DIOCESE OF MERU SACCO
+  new_name: CENTENARY SACCO
+  cs_no: '10068'
+- old_name: SOUTH IMENTI SACCO
+  new_name: YETU SACCO
+  cs_no: '6366'
+- old_name: BUTETE SACCO
+  new_name: FARIDI SACCO
+  cs_no: '2655'
+- old_name: MOMBASA TEACHERS SACCO SOCIETY LTD
+  new_name: MAFANIKIO SACCO
+  cs_no: '2484'
+- old_name: ACO
+  new_name: AIRPORT SACCO
+  cs_no: '7315'
+- old_name: TESCOM SACCO
+  new_name: GOODWAY SACCO
+  cs_no: '1194'
+- old_name: MERU NORTH FARMERS SACCO
+  new_name: DHABITI SACCO
+  cs_no: '4918'
+- old_name: NITHI TEA SACCO
+  new_name: THAMANI SACCO
+  cs_no: '5014'
+- old_name: KILIFI TEACHERS SACCO
+  new_name: IMARIKA SACCO
+  cs_no: '2255'
+- old_name: KIAMBU UNITY SACCO
+  new_name: K-UNITY SACCO
+  cs_no: '2275'
+- old_name: MUHIGIA SACCO SOCIETY LTD
+  new_name: OLLIN SACCO
+  cs_no: '2494'
+- old_name: MWALIMU SACCO
+  new_name: MWALIMU NATIONAL SACCO
+  cs_no: '2265'
+- old_name: KERICHO TEA SACCO
+  new_name: KENYA HIGHLANDS SACCO
+  cs_no: '6336'
+- old_name: TRANS NZOIA TEACHERS SACCO
+  new_name: TRANS-NATIONAL TIMES SACCO
+  cs_no: '2660'
+- old_name: KERENGA SACCO
+  new_name: KENYA TEA SACCO
+  cs_no: '3176'
+- old_name: KIAMBAA DAIRY SACCO
+  new_name: JOINAS SACCO
+  cs_no: '9111'
+- old_name: BURETI SACCO
+  new_name: PATNA SACCO
+  cs_no: '5932'
+- old_name: NYANDARUA TEACHERS SACCO
+  new_name: TOWER SACCO
+  cs_no: '2559'
+- old_name: KICOWO SACCO
+  new_name: NUFAIKA SACCO
+  cs_no: '2271'
+- old_name: SOT TEA SACCO
+  new_name: STEGRO SACCO
+  cs_no: '6570'
+- old_name: SAMBURU TEACHERS SACCO
+  new_name: DUMISHA SACCO
+  cs_no: '3248'
+- old_name: IRIANYI TEA SACCO
+  new_name: KENYA ACHIEVERS SACCO
+  cs_no: '8843'
+- old_name: KIAMBU TEA SACCO
+  new_name: TAI SACCO
+  cs_no: '6447'
+- old_name: CHEBOSOBON SACCO
+  new_name: GREENHILLS SACCO
+  cs_no: '11346'
+- old_name: KAGWE CHRISTIAN SACCO
+  new_name: FARIJI SACCO
+  cs_no: '9231'
+- old_name: MERU SOUTH FARMERS SACCO
+  new_name: SOUTHERN STAR SACCO
+  cs_no: '7178'
+- old_name: MURATA SACCO
+  new_name: AMICA SAC
+  cs_no: '8056'
+- old_name: KEIYO TEACHERS SACCO
+  new_name: PRIME-TIME SACCO
+  cs_no: '7591'
+- old_name: METROPOLITAN SACCO
+  new_name: METROPOLITAN NATIONAL SACCO
+  cs_no: '2628'
+- old_name: WAKULIMA DAIRY SACCO
+  new_name: WAKULIMA COMMERCIAL SACCO
+  cs_no: '10226'
+- old_name: KENYA CANNERS SACCO
+  new_name: AZIMA SACCO
+  cs_no: '1615'
+- old_name: NAROK TEACHERS SACCO
+  new_name: GOOD HOPE SACCO
+  cs_no: '2749'
+- old_name: MURANGA TEACHERS SACCO
+  new_name: MENTOR SACCO
+  cs_no: '2648'
+- old_name: NAKURU TEACHERS SACCO
+  new_name: COSMOPOLITAN SACCO
+  cs_no: '2675'
+- old_name: WARENG TEACHERS SACCO
+  new_name: THE NOBLE SACCO
+  cs_no: '2624'
+- old_name: GASTAMECO SACCO
+  new_name: BIASHARA TOSHA SACCO
+  cs_no: '10897'
+- old_name: MACADAMIA SACCO
+  new_name: JIJENGE SACCO
+  cs_no: '5937'
+- old_name: MASAKU TEACHERS SACCO
+  new_name: KWETU SACCO
+  cs_no: '1781'
+- old_name: MATHIRA TEA SACCO
+  new_name: BARAKA SACCO
+  cs_no: '5988'
+- old_name: MUNGANIA TEA GROWERS
+  new_name: DAIMA SACCO
+  cs_no: '6267'
+- old_name: BARINGO TEACHERS SACCO
+  new_name: BORESHA SACCO
+  cs_no: '2549'
+- old_name: THIKA DISTRICT TEACHERS SACCO
+  new_name: ORIENT SACCO
+  cs_no: '8012'
+- old_name: NYAHURURU UMOJA SACCO
+  new_name: VIKTAS SACCO
+  cs_no: '11121'
+- old_name: EMBU TEACHERS SACCO
+  new_name: WINAS SACCO
+  cs_no: '2633'
+- old_name: NYERI TEACHERS SACCO
+  new_name: NEW-FORTIS SACCO
+  cs_no: '2567'
+- old_name: MWEA RICE SACCO
+  new_name: LAINISHA SACCO
+  cs_no: '6679'
+- old_name: MWALIMU NATIONAL SACCO
+  new_name: MWALIMU NATIONAL
+  cs_no: '2265'
+- old_name: MAUA METHODIST HOSPITAL SACCO
+  new_name: MMH SACCO
+  cs_no: '7320'
+- old_name: BARINGO FARMERS SACCO
+  new_name: SKYLINE SACCO
+  cs_no: '5651'
+- old_name: NANDI TEACHERS SACCO
+  new_name: TRANS- ELITE COUNTY SACCO
+  cs_no: '2709'
+- old_name: CHEMILIL SACCO
+  new_name: JUMUIKA SACCO
+  cs_no: '1920'
+- old_name: BORABU FARMERS SACCO
+  new_name: VISION POINT SACCO
+  cs_no: '5459'
+- old_name: KIRINYAGA TEA SACCO
+  new_name: BINGWA SACCO
+  cs_no: '4107'
+- old_name: TUPENDANE SACCO
+  new_name: UNI-COUNTY SACCO
+  cs_no: '2310'
+- old_name: KAKAMEGA TEACHERS SACCO
+  new_name: INVEST AND GROW (IG) SACCO
+  cs_no: '2738'
+- old_name: GILGIL SACCO
+  new_name: VISION AFRICA SACCO
+  cs_no: '10624'
+- old_name: SIAYA TEACHERS SACCO
+  new_name: TARAJI SACCO
+  cs_no: '2865'
+- old_name: KITALE TEA SACCO
+  new_name: TRANS COUNTIES SACCO
+  cs_no: '6918'
+- old_name: SAMBURU TRADERS SACCO
+  new_name: SUPA SACCO
+  cs_no: '5142'
+- old_name: THARAKA NITHI SACCO
+  new_name: TRANS NATION SACCO
+  cs_no: '6826'
+- old_name: KIRINYAGA DISTRICT FARMERS SACCO
+  new_name: FORTUNE SACCO
+  cs_no: '8379'
+- old_name: SILIBWET SACCO
+  new_name: KENYA MIDDLAND SACCO
+  cs_no: '11933'
+- old_name: KURIA TEACHERS SACCO
+  new_name: STAKE KENYA SACCO
+  cs_no: '7221'
+- old_name: MUMIAS OUTGROWERS SACCO
+  new_name: NITUNZE SACCO
+  cs_no: '3109'
+- old_name: NAKU SACCO
+  new_name: SHOPPERS SACCO
+  cs_no: '6919'
+- old_name: TAITA TAVETA TEACHERS
+  new_name: QWETU SACCO
+  cs_no: '2523'
+- old_name: EMBU FARMERS SACCO
+  new_name: NAWIRI SACCO
+  cs_no: '6894'
+- old_name: KAPENGURIA TEACHERS SACCO
+  new_name: ECO-PILAR SACCO
+  cs_no: '2690'
+- old_name: MERU FARMERS SACCO
+  new_name: CAPITAL SACCO
+  cs_no: '10672'
+- old_name: NATION STAFF SACCO
+  new_name: NATION SACCO
+  cs_no: '2386'
+- old_name: BUNGOMA TEACHERS SACCO
+  new_name: NG’ARISHA SACCO
+  cs_no: '2876'
+- old_name: MARSABIT TEACHERS SACCO
+  new_name: BI-HIGH SACCO
+  cs_no: '2795'
+- old_name: CHEPSOL TEA GROWERS SACCO
+  new_name: KIMBILIO DAIMA SACCO
+  cs_no: '6780'
+- old_name: KWALE TEACHERS SACCO
+  new_name: TABASAMU SACCO
+  cs_no: '2635'
+- old_name: MATHIRA FARMERS SACCO
+  new_name: ENEA SACCO
+  cs_no: '9187'
+- old_name: MURAMATI SACCO
+  new_name: UNAITAS SACCO
+  cs_no: '6760'

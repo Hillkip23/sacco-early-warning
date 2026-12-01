@@ -1,0 +1,34 @@
+year: 2019
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX IV: SUMMARY OF THE PERFORMANCE OF DT-SACCOS BY TOTAL ASSETS'
+  header: ' TOTAL TOTAL TOTAL ASSET DEPOSITS GROSS INCOME (KSHS. (KSHS. LOANS (KSHS. (KSHS. NAME OF DT-SACCO BILLIONS) BILLIONS)
+    BILLIONS) BILLIONS) LARGE TIERED (SIZED) DT-SACCOS BY TOTAL ASSETS '
+  header_measures:
+  - deposits
+  - total_assets
+  pages:
+  - 103
+  - 104
+  - 105
+  - 106
+  table_ids:
+  - p103_t1
+  - p104_t2
+  - p105_t1
+  - p106_t1
+  n_values: 4
+  values:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 1.09
+  rows: 171
+  rank_gaps:
+  - 92
+  rows_not_read: []
+events: []
+renames: []

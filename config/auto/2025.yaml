@@ -1,0 +1,202 @@
+year: 2025
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX III: GROWTH PERFORMANCE INDICATORS FOR DT-SACCOS'
+  header: ' G N IK N A R 5 2 0 2 - NAME OF DT-SACCO SOCIETY TOTAL ASSETS (KSHS. TOTAL DEPOSITS GROSS LOANS (KSHS. TOTAL INCOME
+    (KSHS. BILLIONS) BILLIONS) (KSHS. BILLIONS) BILLIONS) 2024 2024 2025 2025 2024 2024 2025 2025 2024 2024 2025 2025 2024
+    2024 2025 LARGE TIERED (SIZED) DT-SACCOs BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  pages:
+  - 170
+  - 171
+  - 172
+  - 173
+  - 174
+  table_ids:
+  - p170_t1
+  - p171_t1
+  - p172_t1
+  - p173_t1
+  - p174_t1
+  n_values: 8
+  values:
+  - total_assets@prev
+  - total_assets
+  - deposits@prev
+  - deposits
+  - gross_loans@prev
+  - gross_loans
+  - total_income@prev
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 1.73
+  rows: 179
+  rank_gaps: []
+  rows_not_read: []
+- kind: growth
+  sacco_type: NWDT
+  heading: 'APPENDIX IV: GROWTH PERFORMANCE INDICATORS FOR NWDT-SACCOS'
+  header: ' G- N IK N A R 5 2 0 2 NAME OF NWDT-SACCO SOCIETY TOTAL ASSETS TOTAL DEPOSITS GROSS LOANS TOTAL INCOME (KSHS. (KSHS.
+    (KSHS. (KSHS. MILLIONS) MILLIONS) MILLIONS) MILLIONS) 2024 2025 2024 2025 2024 2025 2024 2025 LARGE TIERED (SIZED) NWDT-SACCOs
+    BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  pages:
+  - 175
+  - 176
+  - 177
+  - 178
+  table_ids:
+  - p175_t1
+  - p176_t2
+  - p177_t2
+  - p178_t2
+  n_values: 8
+  values:
+  - total_assets@prev
+  - total_assets
+  - deposits@prev
+  - deposits
+  - gross_loans@prev
+  - gross_loans
+  - total_income@prev
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 0.34
+  rows: 177
+  rank_gaps:
+  - 124
+  note: Page text suggested millions but the median total assets printed is 0.34, so the figures are read as KSh billions.
+  rows_not_read: []
+- kind: stability
+  sacco_type: DT
+  heading: 'APPENDIX V: FINANCIAL STABILITY INDICES FOR DT-SACCOS'
+  header: ' CORE CAPITAL TO TOTAL ASSET (CCA) CORE CAPITAL TO TOTAL DEPOSITS (CCD) INSTITUTIONAL CAPITAL TO TOTAL ASSETS (ICA)
+    EXTERNAL BORROWING TO TOTAL ASSETS NPL RATIO N O D E S A B G N IK N A R S T E S S A L A T O T PRESCRIBED MINIMUM 10% MINIMUM
+    8% MINIMUM 8% MAXIMUM 25% - STANDARDS NAME OF THE DT- 2024 '
+  header_measures:
+  - core_capital_to_assets
+  - core_capital_to_deposits
+  - institutional_capital_to_assets
+  - external_borrowing_to_assets
+  - npl_ratio
+  pages:
+  - 179
+  - 180
+  - 181
+  - 182
+  - 183
+  table_ids:
+  - p179_t1
+  - p180_t1
+  - p181_t1
+  - p182_t1
+  - p183_t1
+  n_values: 10
+  values:
+  - core_capital_to_assets@prev
+  - core_capital_to_assets
+  - core_capital_to_deposits@prev
+  - core_capital_to_deposits
+  - institutional_capital_to_assets@prev
+  - institutional_capital_to_assets
+  - external_borrowing_to_assets@prev
+  - external_borrowing_to_assets
+  - npl_ratio@prev
+  - npl_ratio
+  unit_factor: 1.0
+  rows: 178
+  rank_gaps:
+  - 149
+  rows_not_read:
+  - row: 43
+    rank: 149
+    name: SETYON
+    n_values: 5
+    expected: 10
+    values: 17.25% 23.63% 11.36% 0.00% 4.33%
+    table_id: p182_t1
+- kind: stability
+  sacco_type: NWDT
+  heading: 'APPENDIX VI: FINANCIAL STABILITY INDICES FOR NWDT-SACCOS'
+  header: ' D E S A B G N IK N A R S T E S S A L A T O T N O CORE CAPITAL TO TOTAL ASSET (CCA) CORE CAPITAL TO TOTAL DEPOSITS
+    (CCD) RETAINED EARNINGS& RESERVES TO CORE CAPITAL EXTERNAL BORROWING TO TOTAL ASSETS NPL RATIO PRESCRIBED STANDARDS MINIMUM
+    8% MINIMUM 5% MINIMUM 5% MAXIMUM 25% - NAME OF THE DT-SACCO 2'
+  header_measures:
+  - core_capital_to_assets
+  - core_capital_to_deposits
+  - retained_earnings_to_core_capital
+  - external_borrowing_to_assets
+  - npl_ratio
+  pages:
+  - 184
+  - 185
+  - 186
+  - 187
+  - 188
+  table_ids:
+  - p184_t1
+  - p185_t1
+  - p186_t1
+  - p187_t1
+  - p188_t1
+  n_values: 10
+  values:
+  - core_capital_to_assets@prev
+  - core_capital_to_assets
+  - core_capital_to_deposits@prev
+  - core_capital_to_deposits
+  - retained_earnings_to_core_capital@prev
+  - retained_earnings_to_core_capital
+  - external_borrowing_to_assets@prev
+  - external_borrowing_to_assets
+  - npl_ratio@prev
+  - npl_ratio
+  unit_factor: 1.0
+  rows: 175
+  rank_gaps:
+  - 68
+  - 91
+  - 120
+  rows_not_read:
+  - row: 38
+    rank: 68
+    name: ACK IMANI TALENT
+    n_values: 5
+    expected: 10
+    values: 13.75% 16.92% 50.52% 0.00% 1.53%
+    table_id: p185_t1
+  - row: 22
+    rank: 91
+    name: URBAN ROADS
+    n_values: 5
+    expected: 10
+    values: 12.97% 15.88% 92.77% 0.00% 11.98%
+    table_id: p186_t1
+  - row: 14
+    rank: 120
+    name: KENFAM
+    n_values: 5
+    expected: 10
+    values: 14.68% 17.54% 69.98% 0.00% 2.06%
+    table_id: p187_t1
+events:
+- name: Nufaika SACCO Society Ltd
+  event: voluntary_exit
+  reason: Voluntary cessation of undertaking SACCO business upon the voluntary resolution of members to join another Regulated
+    SACCO Society.
+  page: 40
+- name: PESA SACCO Society Ltd
+  event: revoked
+  reason: Failure to apply for renewal of the authorization and inability to meet members’ financial and compliance obligations
+    following the cessation of business of the employer- institution.
+  page: 40
+renames: []

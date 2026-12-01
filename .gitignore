@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Raw reports are large public PDFs; keep them out of git
+data/raw/sasra_reports/*.pdf
+
+# Intermediate table dumps can be regenerated
+data/interim/*/
+
+# Synthetic data and demo outputs must never be published
+data/demo/
+
+# Keep: data/processed/panel.csv, data/processed/name_map.csv, outputs/ (from the REAL run,
+# so the deployed dashboard works). Before committing outputs, check metrics.json says
+# "synthetic_data": false.
+
+.DS_Store
+.vscode/
+
+# Local logs and scratch files
+*.log
+*_log*.txt
+scan_diag*.txt
+diag*.txt
+appendix_*.txt
+
+# Named model scores stay private
+outputs/scores_latest.csv
+outputs/contributions_latest.csv
+outputs/backtest_predictions.csv

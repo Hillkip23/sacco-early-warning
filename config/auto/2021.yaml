@@ -1,0 +1,60 @@
+year: 2021
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX II: SUMMARY OF THE PERFORMANCE OF DT-SACCOS'
+  header: ' G N IK N A R NAME OF DT-SACCO SOCIETY TOTAL TOTAL GROSS TOTAL ASSETS DEPOSITS LOANS INCOME (Kshs B) (Kshs B) (Kshs
+    B) (Kshs B)) LARGE TIERED (SIZED) DT-SACCOS BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  pages:
+  - 84
+  - 85
+  - 86
+  - 87
+  table_ids:
+  - p084_t1
+  - p085_t1
+  - p086_t1
+  - p087_t1
+  n_values: 4
+  values:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 1.21
+  rows: 176
+  rank_gaps: []
+  rows_not_read: []
+- kind: growth
+  sacco_type: NWDT
+  heading: 'APPENDIX III: SUMMARY OF THE PERFORMANCE OF REGULATED NWDT-SACCOS'
+  header: ' PERFORMANCE OF REGULATED NWDT-SACCOs IN 2021 NAME OF REGULATED NWDT-SACCO SOCIETY TOTAL TOTAL GROSS TOTAL ASSETS
+    DEPOSITS LOANS INCOME (Kshs. B) (Kshs. B) (Kshs. B) (Kshs. B) LARGE TIERED (SIZED) NWDT-SACCOS BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  pages:
+  - 88
+  - 89
+  - 90
+  - 91
+  table_ids:
+  - p088_t1
+  - p089_t1
+  - p090_t1
+  - p091_t1
+  n_values: 4
+  values:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 0.25
+  rows: 185
+  rank_gaps: []
+  rows_not_read: []
+events: []
+renames: []

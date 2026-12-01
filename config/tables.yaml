@@ -1,0 +1,28 @@
+# Where the per-SACCO data comes from.
+#
+# Normal route (no editing needed):
+#   python -m sacco_ews.extract dump --year <y>     for each report
+#   python -m sacco_ews.scan --all                   writes config/auto/<year>.yaml
+#   python -m sacco_ews.build_panel
+#
+# The scanner finds Appendix III/IV (growth indicators) and V/VI (financial stability
+# indices) and the table of SACCOs that ceased regulated business. Check its printout:
+# SACCO counts per section, rank gaps, and rows it could not read.
+
+use_auto: true              # read config/auto/<year>.yaml
+presence_is_licensed: true  # a SACCO in a year's growth appendix counts as licensed that year
+
+# Manual override for a year the scanner gets wrong. An entry here replaces the auto
+# file for that year. Column numbers are zero-based positions in the extracted CSV.
+# Example:
+# years:
+#   2019:
+#     tables:
+#       - name: dt_growth
+#         table_ids: [p150_t1, p151_t1]
+#         sacco_type: DT
+#         header_rows: 3
+#         name_col: 2
+#         units: billions
+#         columns: {3: total_assets, 5: deposits}
+years: {}

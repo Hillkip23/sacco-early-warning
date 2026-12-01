@@ -1,0 +1,174 @@
+year: 2022
+sections:
+- kind: growth
+  sacco_type: DT
+  heading: 'APPENDIX II: SUMMARY OF THE PERFORMANCE OF DT-SACCOS'
+  header: 'GNIKNAR NAME OF DT-SACCO SOCIETY TOTAL ASSETS (Kshs. Billions) TOTAL DEPOSITS (Kshs. Billions) GROSS LOANS (Kshs.
+    Billions) TOTAL INCOME (Kshs. Billions) 2021 2022 2021 2022 2021 2022 2021 2022 LARGE TIERED (SIZED) DT-SACCOs BY TOTAL
+    ASSETS '
+  header_measures:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  pages:
+  - 127
+  - 128
+  - 129
+  - 130
+  table_ids:
+  - p127_t1
+  - p128_t1
+  - p129_t1
+  - p130_t1
+  n_values: 8
+  values:
+  - total_assets@prev
+  - total_assets
+  - deposits@prev
+  - deposits
+  - gross_loans@prev
+  - gross_loans
+  - total_income@prev
+  - total_income
+  unit_factor: 1000.0
+  median_total_assets_printed: 1.29
+  rows: 176
+  rank_gaps: []
+  rows_not_read: []
+- kind: stability
+  sacco_type: DT
+  heading: 'APPENDIX III: FINANCIAL STABILITY INDICES FOR DT-SACCOS'
+  header: ' Name of the DT- SACCO/ Core Capital to Total Assets (CCA) Core Capital to Total Deposits (CCD) Institutional Capital
+    to Total Assets (ICA) External Borrowing / Total Asset Liquidity Ratio NPL Ratio Prescribed Standard Minimum 10% Minimum
+    8% Minimum 8% Maximum 25% Minimum 15% - # 2021 2022 2021 2022'
+  header_measures:
+  - core_capital_to_assets
+  - core_capital_to_deposits
+  - institutional_capital_to_assets
+  - external_borrowing_to_assets
+  - liquidity_ratio
+  - npl_ratio
+  pages:
+  - 131
+  - 132
+  - 133
+  - 134
+  table_ids:
+  - p131_t1
+  - p132_t1
+  - p133_t1
+  - p134_t1
+  n_values: 12
+  values:
+  - core_capital_to_assets@prev
+  - core_capital_to_assets
+  - core_capital_to_deposits@prev
+  - core_capital_to_deposits
+  - institutional_capital_to_assets@prev
+  - institutional_capital_to_assets
+  - external_borrowing_to_assets@prev
+  - external_borrowing_to_assets
+  - liquidity_ratio@prev
+  - liquidity_ratio
+  - npl_ratio@prev
+  - npl_ratio
+  unit_factor: 1.0
+  rows: 176
+  rank_gaps: []
+  rows_not_read: []
+- kind: growth
+  sacco_type: NWDT
+  heading: 'APPENDIX IV: SUMMARY OF THE PERFORMANCE OF REGULATED NWDT-SACCOS'
+  header: '-NAR GNIK NAME OF REGULATED NWDT- SACCO SOCIETY TOTAL ASSETS (Kshs. M) TOTAL DEPOSITS (Kshs. M) GROSS LOANS (Kshs.
+    M) TOTAL INCOME (Kshs. M) 2021 2022 2021 2022 2021 2022 2021 2022 LARGE TIERED (SIZED) NWDT-SACCOs BY TOTAL ASSETS '
+  header_measures:
+  - total_assets
+  - deposits
+  - gross_loans
+  - total_income
+  pages:
+  - 135
+  - 136
+  - 137
+  - 138
+  table_ids:
+  - p135_t1
+  - p136_t1
+  - p137_t1
+  - p138_t1
+  n_values: 8
+  values:
+  - total_assets@prev
+  - total_assets
+  - deposits@prev
+  - deposits
+  - gross_loans@prev
+  - gross_loans
+  - total_income@prev
+  - total_income
+  unit_factor: 1.0
+  median_total_assets_printed: 274.4
+  rows: 183
+  rank_gaps: []
+  rows_not_read: []
+- kind: stability
+  sacco_type: NWDT
+  heading: 'APPENDIX V: FINANCIAL STABILITY INDICES FOR NWDT-SACCOS'
+  header: ' Name of the NWDT- SACCO/ Core Capital to Total Assets (CCA) Core Capital to Total Deposits (CCD) Institutional
+    Capital to Core Capital External Borrowing/ Total Assets Liquidity Ratio NPL Ratio Prescribed Standard Minimum 8% Minimum
+    Minimum 50% Maximum 25% Minimum 10% - # 2021 2022 2021 2022 2021 2'
+  header_measures:
+  - core_capital_to_assets
+  - core_capital_to_deposits
+  - retained_earnings_to_core_capital
+  - external_borrowing_to_assets
+  - liquidity_ratio
+  - npl_ratio
+  pages:
+  - 139
+  - 140
+  - 141
+  - 142
+  table_ids:
+  - p139_t1
+  - p140_t1
+  - p141_t1
+  - p142_t1
+  n_values: 12
+  values:
+  - core_capital_to_assets@prev
+  - core_capital_to_assets
+  - core_capital_to_deposits@prev
+  - core_capital_to_deposits
+  - retained_earnings_to_core_capital@prev
+  - retained_earnings_to_core_capital
+  - external_borrowing_to_assets@prev
+  - external_borrowing_to_assets
+  - liquidity_ratio@prev
+  - liquidity_ratio
+  - npl_ratio@prev
+  - npl_ratio
+  unit_factor: 1.0
+  rows: 181
+  rank_gaps:
+  - 1
+  - 2
+  rows_not_read:
+  - row: 3
+    rank: 1
+    name: MHASIBU 7.50% 8.40% 8.36% 9.57% 9.54% 10.45% 10.64% 12.00% 57.48% 39.42% 48.13% 40.64% 0.00% 0.00% 0.00% 0.00% 25.04%
+      23.31% 24.63% 21.02% 5.98% 0.95% 5.10% 2.51%
+    n_values: 0
+    expected: 12
+    values: ''
+    table_id: p139_t1
+  - row: 4
+    rank: 2
+    name: NJIWA
+    n_values: 0
+    expected: 12
+    values: ''
+    table_id: p139_t1
+events: []
+renames: []
