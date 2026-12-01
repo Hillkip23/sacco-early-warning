@@ -26,10 +26,10 @@ picked out the SACCOs that got into trouble next year?**
 | 2. Find | Locates the per-SACCO appendices (growth indicators, financial stability indices, exits) and reads each row by sequence, so shifting column layouts don't matter | `scan.py`, `rows.py` |
 | 3. Panel | One SACCO-by-year dataset: both years printed in each report, names matched across years, renamed SACCOs detected from matching figures | `build_panel.py` |
 | 4. Features | Growth, funding and capital ratios, year-on-year changes, size rank | `features.py` |
-| 5. Target | Distress next year: a statutory ratio breach (DT and NWDT minimums differ), negative core capital, a revoked licence, dropping out of the report (voluntary mergers excluded), or a sharp asset fall | `features.py`, `config/model.yaml` |
+| 5. Target | Distress next year: core capital below the legal minimum (10% of assets for DT, 8% for NWDT), negative core capital, or a revoked licence. Mergers, renames and unexplained exits are not counted | `features.py`, `config/model.yaml` |
 | 6. Model | Logistic regression and gradient boosting, tested **out of time** (each year predicted only from earlier years) | `model.py` |
 | 7. Explain | SHAP contributions for every SACCO's score | `model.py` |
-| 8. Dashboard | Watchlist, SACCO profiles, model performance | `app/app.py` |
+| 8. Dashboard | Capital headroom monitor (rule-based), trends, SACCO profiles, and the model in a labelled experimental tab | `app/app.py` |
 
 ## Results
 
@@ -97,6 +97,10 @@ streamlit run app/app.py -- --public   # sector figures only, no SACCO names (or
 # Real data: save the SASRA Supervision Annual Reports as
 #   data/raw/sasra_reports/sasra_supervision_<year>.pdf
 python -m sacco_ews.run    # extract -> find SACCO tables -> panel -> model -> charts
+
+# Or skip the PDFs: the extracted panel is in data/processed/, so this rebuilds the model and charts
+python -m sacco_ews.model
+python -m sacco_ews.eda
 pytest
 ```
 
@@ -106,7 +110,7 @@ pytest
 - **New distress only.** A SACCO already breaching a ratio is not an "early" warning. The target counts SACCOs that are compliant this year and in distress next year; already-distressed SACCOs are listed separately.
 - **Simple models first.** There are only a few hundred regulated SACCOs, so the logistic model is the baseline and the boosted model has to beat it out of time to be used.
 - **Every number traceable.** Each panel value comes from a named table on a named page of a named report (`config/auto/<year>.yaml`), and every name match, rename and exit is logged in `data/processed/`.
-- **Exits are not all failures.** SASRA lists the reason each SACCO stopped regulated business. Voluntary mergers are excluded from the distress target.
+- **Exits are not all failures.** SASRA lists the reason each SACCO stopped regulated business. Only recorded licence revocations count as failures; mergers and voluntary exits do not.
 
 ## Limits
 
